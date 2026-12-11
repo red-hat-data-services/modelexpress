@@ -447,7 +447,8 @@ docker run -p 8001:8001 model-express
 
 Konflux server and operator images use separate UBI 9.9 build and runtime
 stages in `docker/Dockerfile.konflux` and `docker/Dockerfile.konflux.operator`.
-The operator runtime uses `ubi9/ubi-minimal-pqc` for post-quantum cryptography support.
+The server and operator runtime stages use the UBI 9.9 Minimal PQC image from
+`registry.redhat.io` for post-quantum cryptography support.
 Keep their RPM locks aligned with those image releases; regenerate them with
 `./docker/konflux/lock-rpms.sh all` after changing a base image.
 
