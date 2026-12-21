@@ -24,7 +24,7 @@ RUN cargo build --release --locked --package modelexpress-operator-openshift \
     && ci/check-fips-crypto.sh target/release/modelexpress-operator-openshift \
     && cp target/release/modelexpress-operator-openshift /modelexpress-operator
 
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1794497468@sha256:9aca95ae4e261eab848dc6abdfd08eb4c2453944232021245b2e3108eb25ae18
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1797828015@sha256:cb64f36e60a5774d1d17f4553ee4661351b6eea5560844927b54b6d604dc32a5
 
 RUN microdnf install -y --nodocs ca-certificates openssl-libs \
     && microdnf clean all
